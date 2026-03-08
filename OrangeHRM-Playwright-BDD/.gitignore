@@ -1,0 +1,23 @@
+# Maven
+target/
+*.jar
+*.war
+*.rar
+*.zip
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+
+# Project specific
+.classpath
+.project
+.settings/
+*.log
